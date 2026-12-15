@@ -258,3 +258,29 @@ section.resume-section > .my-auto {
     margin: 1.5cm;
   }
 }
+
+/* Language switch: English is the default; Portuguese shows when data-lang="pt" */
+html:not([data-lang="pt"]) [lang="pt"],
+html[data-lang="pt"] [lang="en"] {
+  display: none !important;
+}
+
+.site-nav .lang-switch {
+  margin-left: auto;
+}
+
+#lang-toggle {
+  padding: 0.15rem 0.6rem;
+  border: 1px solid var(--accent);
+  border-radius: 0;
+  background: #fff;
+  color: var(--accent);
+  font: inherit;
+  font-size: 0.9rem;
+  cursor: pointer;
+}
+
+#lang-toggle:hover {
+  background: var(--accent);
+  color: #fff;
+}
