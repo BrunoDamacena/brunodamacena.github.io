@@ -15,63 +15,28 @@
     <!-- Bootstrap core CSS -->
     <link href="vendor/bootstrap/css/bootstrap.min.css" rel="stylesheet">
 
-    <!-- Custom fonts for this template -->
-    <link href="https://fonts.googleapis.com/css?family=Saira+Extra+Condensed:100,200,300,400,500,600,700,800,900"
-        rel="stylesheet">
-    <link href="https://fonts.googleapis.com/css?family=Open+Sans:300,300i,400,400i,600,600i,700,700i,800,800i"
-        rel="stylesheet">
+    <!-- Fonts and icons -->
     <link href="vendor/font-awesome/css/font-awesome.min.css" rel="stylesheet">
-    <link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/devicons/devicon@master/devicon.min.css">
-    <link rel="stylesheet"
-        href="https://cdn.rawgit.com/konpa/devicon/df6431e323547add1b4cf45992913f15286456d3/devicon.min.css">
-    <link href="vendor/simple-line-icons/css/simple-line-icons.css" rel="stylesheet">
 
-    <!-- Custom styles for this template -->
-    <link href="css/main.min.css" rel="stylesheet">
+    <!-- Layout and styles -->
+    <link href="css/plain.css" rel="stylesheet">
 
 </head>
 
 <body id="page-top">
 
-    <nav class="navbar navbar-expand-lg navbar-dark bg-primary fixed-top" id="sideNav">
-        <a class="navbar-brand js-scroll-trigger" href="#page-top">
-            <span class="d-block d-lg-none">Bruno Damacena</span>
-            <span class="d-none d-lg-block">
-                <img class="img-fluid img-profile rounded-circle mx-auto mb-2" src="img/profile.jpg" alt="">
-            </span>
-        </a>
-        <button class="navbar-toggler" type="button" data-toggle="collapse" data-target="#navbarSupportedContent"
-            aria-controls="navbarSupportedContent" aria-expanded="false" aria-label="Toggle navigation">
-            <span class="navbar-toggler-icon"></span>
-        </button>
-        <div class="collapse navbar-collapse" id="navbarSupportedContent">
-            <ul class="navbar-nav">
-                <li class="nav-item">
-                    <a class="nav-link js-scroll-trigger" href="#about">About</a>
-                </li>
-                <li class="nav-item">
-                    <a class="nav-link js-scroll-trigger" href="#experience">Experience</a>
-                </li>
-                <li class="nav-item">
-                    <a class="nav-link js-scroll-trigger" href="#education">Education</a>
-                </li>
-                <li class="nav-item">
-                    <a class="nav-link js-scroll-trigger" href="#skills">Skills</a>
-                </li>
-                <li class="nav-item">
-                    <a class="nav-link js-scroll-trigger" href="#hobbies">Hobbies</a>
-                </li>
-                <li class="nav-item">
-                    <a class="nav-link js-scroll-trigger" href="#projects">Projects</a>
-                </li>
-                <li class="nav-item">
-                    <a class="nav-link js-scroll-trigger" href="#contact">Contacts</a>
-                </li>
-            </ul>
-        </div>
+<nav class="site-nav">
+        <ul>
+            <li><a class="js-scroll-trigger" href="#about">About</a></li>
+            <li><a class="js-scroll-trigger" href="#experience">Experience</a></li>
+            <li><a class="js-scroll-trigger" href="#education">Education</a></li>
+            <li><a class="js-scroll-trigger" href="#skills">Skills</a></li>
+            <li><a class="js-scroll-trigger" href="#projects">Projects</a></li>
+            <li><a class="js-scroll-trigger" href="#contact">Contact</a></li>
+        </ul>
     </nav>
 
-    <div class="container-fluid p-0">
+    <div class="page">
 
         <section class="resume-section p-3 p-lg-5 d-flex d-column" id="about">
             <div class="my-auto">
@@ -85,66 +50,43 @@
                     let dob = "02/18/1997";
                     document.write(Math.abs(new Date(Date.now() - new Date(dob)).getUTCFullYear() - 1970));
                 </script> 
-                years old. Computer Engineer Bachelor and Backend Software Engineer at Fortis Games. I like music, movies, video games, and Rubik's Cubes.</div>
-                <div class="container no-padding">
-                    <div id="quotesCarousel" class="carousel slide" data-ride="carousel">
-                        <div class="carousel-inner" role="listbox">
-                            <div class="carousel-item active" style="min-height: 100px;">
-                                <blockquote class="blockquote mb-0">&ldquo;If you are working on something that you
-                                    really care about, you don't have to be pushed. The vision pulls you&rdquo;
-                                </blockquote>
-                                <footer class="blockquote-footer">Steve Jobs</footer>
-                            </div>
-                            <div class="carousel-item" style="min-height: 100px;">
-                                <blockquote class="blockquote mb-0">&ldquo;Isn't it enough to see that a garden is
-                                    beautiful without having to believe that there are fairies at the bottom of it
-                                    too?&rdquo;</blockquote>
-                                <footer class="blockquote-footer">Douglas Adams</footer>
-                            </div>
-                            <div class="carousel-item" style="min-height: 100px;">
-                                <blockquote class="blockquote mb-0">&ldquo;All that is gold does not glitter, not all
-                                    those who wander are lost. The old that is strong does not wither, deep roots are
-                                    not reached by the frost.&rdquo;</blockquote>
-                                <footer class="blockquote-footer">J. R. R. Tolkien</footer>
-                            </div>
-                            <div class="carousel-item" style="min-height: 100px;">
-                                <blockquote class="blockquote mb-0">&ldquo;Don't kid yourself that you're going to live
-                                    again after you're dead, you're not. Make the most of the one life you've got. Live
-                                    it to the full.&rdquo;</blockquote>
-                                <footer class="blockquote-footer">Richard Dawkins</footer>
-                            </div>
-                        </div>
-                    </div>
-
+                years old. Computer Engineer Bachelor and Backend Software Engineer. Outside work, I solve Rubik's Cubes and play drums.</div>
                 </div>
-
-            </div>
         </section>
 
-        <section class="resume-section p-3 p-lg-5 d-flex flex-column" id="experience">
+                <section class="resume-section p-3 p-lg-5 d-flex flex-column" id="experience">
             <div class="my-auto">
                 <h2 class="mb-5">Experience</h2>
 
                 <div class="resume-item d-flex flex-column flex-md-row mb-5">
                     <div class="resume-content mr-auto">
                         <h3 class="mb-0">Backend Software Engineer</h3>
-                        <div class="subheading mb-3">Fortis Games</div>
-                        <p>
-                            To this date, I have worked as a Software Engineer at Fortis Games, developing gameplay and backend features for a live-service mobile game using Unity (C#) and .NET. My work focuses on platform integrations, developer and QA tooling, backend infrastructure, and observability, helping improve the reliability of both the game and the development process.
-                        </p>
+                        <div class="subheading mb-3">Fortis Games · Remote, Global</div>
+                        <p>Backend engineer on a live-service mobile game built with Unity (C#) and .NET. I build gameplay, platform, and backend features, plus internal tooling for support and developers. The studio closed in November 2026.</p>
+                        <ul>
+                            <li>Built internal player-support tooling for inventory inspection, resource history, log analysis, and game-state debugging, cutting investigation time for support and developers.</li>
+                            <li>Integrated Bugsnag and Datadog crash reporting and automated log collection to improve production monitoring.</li>
+                            <li>Developed game-server management, health monitoring, and Docker-based cloud deployments, shortening the time to spin up feature environments.</li>
+                            <li>Automated release tooling and TestFlight distribution, reducing manual release effort.</li>
+                            <li>Implemented GDPR, ATT, age verification, and regional compliance features across Android and iOS.</li>
+                            <li>Integrated GitHub Copilot and Claude into daily workflows, speeding up boilerplate generation and code reviews.</li>
+                        </ul>
                     </div>
                     <div class="resume-date text-md-right">
-                        <span class="text-primary">August 2025 - Present</span>
+                        <span class="text-primary">August 2025 - November 2026</span>
                     </div>
                 </div>
 
                 <div class="resume-item d-flex flex-column flex-md-row mb-5">
                     <div class="resume-content mr-auto">
                         <h3 class="mb-0">Backend Software Engineer</h3>
-                        <div class="subheading mb-3">Nuvemshop</div>
-                        <p>
-                            For more than three years, I worked as a Backend Software Engineer at Nuvemshop. My job was to assist in the maintenance and development of testable and scalable features using NestJS with TypeScript. Besides, I acted as a gatekeeper for public APIs to guarantee standardization, good practices, and security of all our endpoints.
-                        </p>
+                        <div class="subheading mb-3">Nuvemshop · Remote, Brazil</div>
+                        <p>Backend engineer on an e-commerce platform, building scalable services and public APIs with NestJS and TypeScript.</p>
+                        <ul>
+                            <li>Designed and built a public REST API for the Tech Partners ecosystem, focused on consistency, documentation, and developer experience.</li>
+                            <li>Optimized database queries and caching to improve API response times.</li>
+                            <li>Built an AWS Lambda function that delivers partner webhooks, cutting delivery time from hours to minutes during peak traffic.</li>
+                        </ul>
                     </div>
                     <div class="resume-date text-md-right">
                         <span class="text-primary">September 2021 - March 2025</span>
@@ -153,9 +95,9 @@
 
                 <div class="resume-item d-flex flex-column flex-md-row mb-5">
                     <div class="resume-content mr-auto">
-                        <h3 class="mb-0">Software Developer &amp; Agile Master</h3>
-                        <div class="subheading mb-3">bwtech</div>
-                        <p>For almost two years, I worked as a Software Developer and Agile Master at bwtech. My job was in collecting telecommunications data and extracting geolocation information using C++ and Python applications, displaying the data in a .NET and JS Web Interface, and providing Business Intelligence to Telecom Engineers by providing raw data and automatic reports. In addition to software development and maintenance and continuous processing, integrations, and deploys, I worked as a Tech Lead and an Agile Process Manager.</p>
+                        <h3 class="mb-0">Software Developer</h3>
+                        <div class="subheading mb-3">Bwtech · Belo Horizonte, MG, Brazil</div>
+                        <p>Built a backend application that extracted data from cellular antennas, converted it into geolocation information, and generated automated KPI reports for telecom clients.</p>
                     </div>
                     <div class="resume-date text-md-right">
                         <span class="text-primary">January 2020 - September 2021</span>
@@ -164,9 +106,8 @@
 
                 <div class="resume-item d-flex flex-column flex-md-row mb-5">
                     <div class="resume-content mr-auto">
-                        <h3 class="mb-0">Software Developer Intern</h3>
-                        <div class="subheading mb-3">bwtech</div>
-                        <p>During 2019, I worked as a Software Developer Intern at bwtech, first at the Architecture and Maintenance team as a Full Stack Developer, providing maintenance at the source code, then at the NetGeo team, also providing maintenance and assisting at new features development.</p>
+                        <h3 class="mb-0">Full-stack Developer Intern</h3>
+                        <div class="subheading mb-3">Bwtech</div>
                     </div>
                     <div class="resume-date text-md-right">
                         <span class="text-primary">January 2019 - January 2020</span>
@@ -175,23 +116,11 @@
 
                 <div class="resume-item d-flex flex-column flex-md-row mb-5">
                     <div class="resume-content mr-auto">
-                        <h3 class="mb-0">Web Developer Intern</h3>
-                        <div class="subheading mb-3">EuNenem.com</div>
-                        <p>For more than a year, I worked as a Web Developer Intern in the startup EuNeném.  I provided maintenance at the company website using PHP, CodeIgniter, and AngularJS, assisted with new features developments, and with lead conversion features.</p>
+                        <h3 class="mb-0">Web Development Intern</h3>
+                        <div class="subheading mb-3">EuNeném</div>
                     </div>
                     <div class="resume-date text-md-right">
                         <span class="text-primary">December 2017 - January 2019</span>
-                    </div>
-                </div>
-
-                <div class="resume-item d-flex flex-column flex-md-row mb-5">
-                    <div class="resume-content mr-auto">
-                        <h3 class="mb-0">Monitor</h3>
-                        <div class="subheading mb-3">CEFET-MG</div>
-                        <p>During two semesters at college in CEFET-MG, I was the Analytic Geometry and Linear Algebra monitor, assisting the professor and mentoring the students on the subject.</p>
-                    </div>
-                    <div class="resume-date text-md-right">
-                        <span class="text-primary">February 2017 - December 2017</span>
                     </div>
                 </div>
 
@@ -203,19 +132,11 @@
             <div class="my-auto">
                 <h2 class="mb-5">Education</h2>
 
-                <div class="resume-item d-flex flex-column flex-md-row mb-5">
-                    <div class="resume-content mr-auto">
-                        <h3 class="mb-0">Computer Engineering Bachelor's Degree</h3>
-                        <div class="subheading mb-3">Centro Federal de Educação Tecnológica de Minas Gerais - CEFET-MG</div>
-                        <p class="text-primary">August 2016 - July 2022</span></p>
-                    </div>
-                </div>
-
                 <div class="resume-item d-flex flex-column flex-md-row">
                     <div class="resume-content mr-auto">
-                        <h3 class="mb-0">High School</h3>
-                        <div class="subheading mb-3">Instituto Federal de Educação, Ciência e Tecnologia da Bahia - IFBA</div>
-                        <p class="text-primary">August 2016 - July 2022</p>
+                        <h3 class="mb-0">Bachelor of Science in Computer Engineering</h3>
+                        <div class="subheading mb-3">Centro Federal de Educação Tecnológica de Minas Gerais - CEFET-MG</div>
+                        <p class="text-primary">Graduated 2022</p>
                     </div>
                 </div>
 
@@ -226,190 +147,15 @@
             <div class="my-auto">
                 <h2 class="mb-5">Skills</h2>
                 <div class="subheading mb-3">Languages</div>
-                <ul class="list-inline list-icons">
-                    <li class="list-inline-item" data-toggle="tooltip" data-placement="top" title="JavaScript">
-                        <i class="devicon-javascript-plain"></i>
-                    </li>
-                    <li class="list-inline-item" data-toggle="tooltip" data-placement="top" title="TypeScript">
-                        <i class="devicon-typescript-plain"></i>
-                    </li>
-                    <li class="list-inline-item" data-toggle="tooltip" data-placement="top" title="Python">
-                        <i class="devicon-python-plain"></i>
-                    </li>
-                    <li class="list-inline-item" data-toggle="tooltip" data-placement="top" title="C++">
-                        <i class="devicon-cplusplus-plain"></i>
-                    </li>
-                    <li class="list-inline-item" data-toggle="tooltip" data-placement="top" title="PHP">
-                        <i class="devicon-php-plain"></i>
-                    </li> 
-                    <li class="list-inline-item" data-toggle="tooltip" data-placement="top" title="Java">
-                        <i class="devicon-java-plain"></i>
-                    </li>                   
-                    <li class="list-inline-item" data-toggle="tooltip" data-placement="top" title="Visual Basic .NET">
-                        <i class="devicon-dot-net-plain-wordmark"></i>
-                    </li>
-                    <li class="list-inline-item" data-toggle="tooltip" data-placement="top" title="C#">
-                        <i class="devicon-csharp-plain"></i>
-                    </li>
-                </ul>
-                <div class="subheading mb-3">Frameworks</div>
-                <ul class="list-inline list-icons">
-                    <li class="list-inline-item" data-toggle="tooltip" data-placement="top" title="NestJS">
-                        <i class="devicon-nestjs-plain"></i>
-                    </li>
-                    <li class="list-inline-item" data-toggle="tooltip" data-placement="top" title="Express.js">
-                        <i class="devicon-express-original"></i>
-                    </li>
-                    <li class="list-inline-item" data-toggle="tooltip" data-placement="top" title="Flask">
-                        <i class="devicon-flask-original"></i>
-                    </li>
-                    <li class="list-inline-item" data-toggle="tooltip" data-placement="top" title="Laravel">
-                        <i class="devicon-laravel-plain"></i>
-                    </li>
-                </ul>
-                <div class="subheading mb-3">Tools &amp; Services</div>
-                <ul class="list-inline list-icons">
-                    <li class="list-inline-item" data-toggle="tooltip" data-placement="top" title="Unity">
-                        <i class="devicon-unity-plain"></i>
-                    </li>
-                    <li class="list-inline-item" data-toggle="tooltip" data-placement="top" title="Node.js">
-                        <i class="devicon-nodejs-plain"></i>
-                    </li>
-                    <li class="list-inline-item" data-toggle="tooltip" data-placement="top" title="Git">
-                        <i class="devicon-git-plain"></i>
-                    </li>
-                    <li class="list-inline-item" data-toggle="tooltip" data-placement="top" title="Docker">
-                        <i class="devicon-docker-plain"></i>
-                    </li>
-                    <li class="list-inline-item" data-toggle="tooltip" data-placement="top" title="Jest">
-                        <i class="devicon-jest-plain"></i>
-                    </li>
-                    <li class="list-inline-item" data-toggle="tooltip" data-placement="top" title="AWS">
-                        <i class="devicon-amazonwebservices-original"></i>
-                    </li>
-                </ul>
-                <div class="subheading mb-3">DBMS</div>
-                <ul class="list-inline list-icons">
-                    <li class="list-inline-item" data-toggle="tooltip" data-placement="top" title="MySQL">
-                        <i class="devicon-mysql-plain"></i>
-                    </li>
-                    <li class="list-inline-item" data-toggle="tooltip" data-placement="top" title="PostgreSQL">
-                        <i class="devicon-postgresql-plain"></i>
-                    </li>
-                </ul>
-                <div class="subheading mb-3">OS</div>
-                <ul class="list-inline list-icons">
-                    <li class="list-inline-item" data-toggle="tooltip" data-placement="top" title="Linux">
-                        <i class="devicon-linux-plain"></i>
-                    </li>
-                    <li class="list-inline-item" data-toggle="tooltip" data-placement="top" title="macOS">
-                        <i class="devicon-apple-original"></i>
-                    </li>
-                    <li class="list-inline-item" data-toggle="tooltip" data-placement="top" title="Windows">
-                        <i class="devicon-windows8-plain"></i>
-                    </li>
-                </ul> 
-                <div class="subheading mb-3">Learning</div>
-                <ul class="list-inline list-icons">
-                    <li class="list-inline-item" data-toggle="tooltip" data-placement="top" title="Go">
-                        <i class="devicon-go-plain"></i>
-                    </li>
-                </ul>    
-            </div>        
-        </section>
-
-        <section class="resume-section p-3 p-lg-5 d-flex flex-column" id="hobbies">
-            <div class="my-auto">
-                <h2 class="mb-5">Hobbies</h2>
-
-                <!-- Visible only on phones and tablets -->
-                <div class="container d-none d-lg-block">
-                    <div class="row">
-                        <div class="col-md-4 mb-5">
-                            <img class="img-fluid img-interests rounded-circle" src="img/hobbies/rubikscube.png">
-                        </div>
-                        <div class="col-md-8 mb-5">
-                            <div class="subheading">Rubik's Cube</div>
-                            <div class="text-justify">Since December 2016, the Rubik's Cube has been one of my favorites hobbies. I always liked challenges and things that allow me to overcome myself, so the cube was an instant addiction to me. I looked up a method to solve it and learned it in one day. Since then, I've been collecting and learning to solve several different models of the puzzle. You can check out my profile at the <a href="https://www.worldcubeassociation.org/persons/2017DAMA01" target="_blank">World Cube Association</a>, the official worldwide organization and regulator of Rubik's Cube competitions.</div>
-                        </div>
-
-                        <div class="col-md-8 mb-5 text-right">
-                            <div class="subheading">Music</div>
-                            <div class="text-justify">Since childhood, music has been a great passion. Influenced by my parents, my interest in learning to play instruments for fun arose. Since then, I've been self-taught to play several different instruments. I play the guitar, bass, ukulele, cavaquinho. I'm also passionate about percussion, and I play the drums, which is my favorite instrument to jam. I also love the Samba School percussion instruments, and I play almost all of them to some degree.</div>
-                        </div>
-                        <div class="col-md-4 mb-5">
-                            <img class="img-fluid img-interests rounded-circle" src="img/hobbies/music.png">
-                        </div>
-
-                        <div class="col-md-4 mb-5">
-                            <img class="img-fluid img-interests rounded-circle" src="img/hobbies/books.png">
-                        </div>
-                        <div class="col-md-8 mb-5">
-                            <div class="subheading">Books</div>
-                            <div class="text-justify">I was taught to read by my mom at age 4. Since then, I started to read a lot of comic books, starting with a Brazilian classic Turma da Mônica (Monica's Gang), by Maurício de Souza. I remember the first book that I read was The Secret Garden, by Frances Hodgson Burnett. Today, my favorite books are Lord of The Rings, Harry Potter, A Song of Ice and Fire, and The Hitchhiker's Guide to the Galaxy.</div>
-                        </div>
-
-                        <div class="col-md-8 mb-5 text-right">
-                            <div class="subheading">Movies</div>
-                            <div class="text-justify">Movies and television shows are also a passion for me. I'm always watching something in my spare time. My favorite genres are drama, dystopia, and science fiction. My favorite movies are Star Wars, Lord of the Rings, Back to the Future, The Godfather, and The Breakfast Club. My favorite TV shows are Black Mirror, Lost, Sons of Anarchy, and Breaking Bad.</div>
-                        </div>
-                        <div class="col-md-4 mb-5">
-                            <img class="img-fluid img-interests rounded-circle" src="img/hobbies/cinema.png">
-                        </div>
-
-                        <div class="col-md-4 mb-5">
-                            <img class="img-fluid img-interests rounded-circle" src="img/hobbies/gaming.png">
-                        </div>
-                        <div class="col-md-8 mb-5">
-                            <div class="subheading">Games</div>
-                            <div class="text-justify">Another huge hobby for me is gaming, in a lot of different media. I love role-playing games, so I'm always playing Dungeons & Dragons with my friends. I also love tabletop games, Catan being my favorite one. And I grew up a Nintendo fan since the Nintendo 64 with Super Mario 64, Ocarina of Time, and Star Wars Episode 1: Racer. My favorite genres of video games are RPGs, Puzzles, and Roguelikes, and my favorite games are Breath of the Wild, Portal 2, Undertale, Disco Elysium, Fallout: New Vegas, Bioshock, Super Mario Odyssey, The Talos Principle, Dead Cells, Papers Please, and Hades. You can add me on <a href="http://steamcommunity.com/profiles/76561198070536226" target="_blank">Steam</a> and on <a href="https://nin.codes/brunodamacena" target="_blank">Nintendo Switch</a>.</div>
-                        </div>
-                    </div>
-                </div>
-                <!-- Visible only on desktop -->
-                <div class="container d-lg-none">
-                    <div class="row">
-                        <div class="col-md-4 mb-5">
-                            <img class="img-fluid img-interests rounded-circle" src="img/hobbies/rubikscube.png">
-                        </div>
-                        <div class="col-md-8 mb-5">
-                            <div class="subheading">Rubik's Cube</div>
-                            <div class="text-justify">Since December 2016, the Rubik's Cube has been one of my favorites hobbies. I always liked challenges and things that allow me to overcome myself, so the cube was an instant addiction to me. I looked up a method to solve it and learned it in one day. Since then, I've been collecting and learning to solve several different models of the puzzle. You can check out my profile at the <a href="https://www.worldcubeassociation.org/persons/2017DAMA01" target="_blank">World Cube Association</a>, the official worldwide organization and regulator of Rubik's Cube competitions.</div>
-                        </div>
-
-                        <div class="col-md-4 mb-5">
-                            <img class="img-fluid img-interests rounded-circle" src="img/hobbies/music.png">
-                        </div>
-                        <div class="col-md-8 mb-5">
-                            <div class="subheading">Music</div>
-                            <div class="text-justify">Since childhood, music has been a great passion. Influenced by my parents, my interest in learning to play instruments for fun arose. Since then, I've been self-taught to play several different instruments. I play the guitar, bass, ukulele, cavaquinho. I'm also passionate about percussion, and I play the drums, which is my favorite instrument to jam. I also love the Samba School percussion instruments, and I play almost all of them to some degree.</div>
-                        </div>
-
-                        <div class="col-md-4 mb-5">
-                            <img class="img-fluid img-interests rounded-circle" src="img/hobbies/books.png">
-                        </div>
-                        <div class="col-md-8 mb-5">
-                            <div class="subheading">Books</div>
-                            <div class="text-justify">I was taught to read by my mom at age 4. Since then, I started to read a lot of comic books, starting with a Brazilian classic Turma da Mônica (Monica's Gang), by Maurício de Souza. I remember the first book that I read was The Secret Garden, by Frances Hodgson Burnett. Today, my favorite books are Lord of The Rings, Harry Potter, A Song of Ice and Fire, and The Hitchhiker's Guide to the Galaxy.</div>
-                        </div>
-
-                        <div class="col-md-4 mb-5">
-                            <img class="img-fluid img-interests rounded-circle" src="img/hobbies/cinema.png">
-                        </div>
-                        <div class="col-md-8 mb-5">
-                            <div class="subheading">Movies</div>
-                            <div class="text-justify">Movies and television shows are also a passion for me. I'm always watching something in my spare time. My favorite genres are drama, dystopia, and science fiction. My favorite movies are Star Wars, Lord of the Rings, Back to the Future, The Godfather, and The Breakfast Club. My favorite TV shows are Black Mirror, Lost, Sons of Anarchy, and Breaking Bad.</div>
-                        </div>
-
-                        <div class="col-md-4 mb-5">
-                            <img class="img-fluid img-interests rounded-circle" src="img/hobbies/gaming.png">
-                        </div>
-                        <div class="col-md-8 mb-5">
-                            <div class="subheading">Games</div>
-                            <div class="text-justify">Another huge hobby for me is gaming, in a lot of different media. I love role-playing games, so I'm always playing Dungeons & Dragons with my friends. I also love tabletop games, Catan being my favorite one. And I grew up a Nintendo fan since the Nintendo 64 with Super Mario 64, Ocarina of Time, and Star Wars Episode 1: Racer. My favorite genres of video games are RPGs and Puzzles, and my favorite games are Breath of the Wild, Portal 2, Undertale, Skyrim, Super Mario Odyssey, Celeste, The Talos Principle, Dark Souls, and The Witness. You can add me on <a href="http://steamcommunity.com/profiles/76561198070536226" target="_blank">Steam</a> and on <a href="https://nin.codes/brunodamacena" target="_blank">Nintendo Switch</a>.</div>
-                        </div>
-                    </div>
-                </div>
+                <p class="skill-list">JavaScript, TypeScript, Python, C++, PHP, Java, VB.NET, C#</p>
+                <div class="subheading mb-3">Frameworks &amp; Platforms</div>
+                <p class="skill-list">NestJS, Express.js, Flask, Laravel, Node.js, Unity</p>
+                <div class="subheading mb-3">Cloud, DevOps &amp; Testing</div>
+                <p class="skill-list">Docker, AWS (Lambda, S3, ECS, EC2, SQS, CloudWatch), Git, Jest, GitHub Actions, CircleCI, ArgoCD, PHPUnit, unittest</p>
+                <div class="subheading mb-3">Databases &amp; Caching</div>
+                <p class="skill-list">MySQL, PostgreSQL, TypeORM, DynamoDB, Redis</p>
+                <div class="subheading mb-3">Generative AI Tools</div>
+                <p class="mb-4">Claude Code, GitHub Copilot</p>
             </div>
         </section>
 
@@ -419,47 +165,12 @@
                 <ul class="fa-ul mb-0">
                     <li class="mb-3">
                         <div class="mb-1">
-                            <a href="/synthesis" target="_blank"><i class="fa-li fa fa-external-link"
-                                    data-toggle="tooltip" data-placement="top" title="Go to Project"></i></a>
-                            <div>Synthesis</div>
-                        </div>
-                        <small class="mb-1">Final Project of the subject Digital Games, done with Ramon Griffo. Synthesis is a First-Person Cyberpunk Puzzle game developed with Unity.</small>
-                    </li>
-                    <li class="mb-3">
-                        <div class="mb-1">
                             <a href="https://github.com/BrunoDamacena/lp/tree/master/TP1" target="_blank"><i
                                     class="fa-li fa fa-github" data-toggle="tooltip" data-placement="top"
                                     title="Go to Project"></i></a>
                             <div>SmallOO</div>
                         </div>
                         <small class="mb-1">Final Project of the subject Programming Languages. The project consists of the development of an interpreter for an Object-Oriented programming language made by the professor, called SmallOO.</small>
-                    </li>
-                    <li class="mb-3">
-                        <div class="mb-1">
-                            <a href="https://github.com/gabrieldutra/Catapults" target="_blank"><i
-                                    class="fa-li fa fa-github" data-toggle="tooltip" data-placement="top"
-                                    title="Go to Project"></i></a>
-                            <div>Catapults - Medieval war where you actually control a Ballista</div>
-                        </div>
-                        <small class="mb-1">Final Project of the subject Computer Graphics. Catapults is a game developed in C language using the OpenGL framework.</small>
-                    </li>
-                    <li class="mb-3">
-                        <div class="mb-1">
-                            <a href="https://github.com/IguanaAzul/RubiksCube" target="_blank"><i
-                                    class="fa-li fa fa-github" data-toggle="tooltip" data-placement="top"
-                                    title="Go to Project"></i></a>
-                            <div>Rubik's Cube</div>
-                        </div>
-                        <small class="mb-1">Final Project of the subject Operations Research, done with Ramon Griffo. The project consists of implementing heuristics to solve the Rubik's Cube.</small>
-                    </li>
-                    <li class="mb-3">
-                        <div class="mb-1">
-                            <a href="https://brunodamacena.github.io/calculadora-limite-cumulativo/" target="_blank"><i
-                                    class="fa-li fa fa-external-link" data-toggle="tooltip" data-placement="top"
-                                    title="Go to Project"></i></a>
-                            <div>Cumulative Limit Calculator</div>
-                        </div>
-                        <small class="mb-1">A simple calculator to compute cumulative limits on Rubik's Cubes competitions.</small>
                     </li>
                     <li class="mb-3">
                         <div class="mb-1">
@@ -504,10 +215,6 @@
 
     <!-- Custom scripts for this template -->
     <script src="js/resume.min.js"></script>
-    <!-- 
-    LinkedIn JS is breaking my page, fix later
-    <script type="text/javascript" src="https://platform.linkedin.com/badges/js/profile.js" async defer></script>
-    -->
 
 </body>
 

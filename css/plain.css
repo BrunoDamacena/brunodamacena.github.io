@@ -1,0 +1,260 @@
+/* Plain, résumé-style layout.
+   Bootstrap is still loaded for its grid and utility classes;
+   this file overrides the template's sidebar, headings and colours. */
+
+:root {
+  --ink: #212529;
+  --muted: #5f6670;
+  --rule: #e3e6ea;
+  --accent: #1d4e89;
+}
+
+html {
+  font-size: 16px;
+}
+
+body {
+  margin: 0;
+  padding: 0;
+  background: #fff;
+  color: var(--ink);
+  font-family: Arial, Helvetica, sans-serif;
+  line-height: 1.55;
+}
+
+a {
+  color: var(--accent);
+}
+
+a:hover {
+  color: var(--ink);
+}
+
+.page {
+  max-width: 44rem;
+  margin: 0 auto;
+  padding: 3rem 1.5rem 4rem;
+}
+
+/* Top navigation */
+.site-nav {
+  max-width: 44rem;
+  margin: 0 auto;
+  padding: 2rem 1.5rem 0;
+  font-size: 0.95rem;
+}
+
+.site-nav ul {
+  list-style: none;
+  margin: 0;
+  padding: 0;
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.5rem 1.25rem;
+}
+
+/* Headings */
+h1 {
+  margin: 0 0 0.25rem;
+  font-family: inherit;
+  font-size: 2.25rem;
+  font-weight: 700;
+  line-height: 1.2;
+  text-transform: none;
+  color: var(--ink);
+}
+
+h1 .text-primary {
+  color: var(--ink) !important;
+}
+
+h2 {
+  margin: 0 0 1.25rem;
+  padding-bottom: 0.4rem;
+  border-bottom: 1px solid var(--rule);
+  font-family: inherit;
+  font-size: 0.95rem;
+  font-weight: 700;
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+  color: var(--ink);
+}
+
+h3 {
+  margin: 0;
+  font-family: inherit;
+  font-size: 1.05rem;
+  font-weight: 600;
+  text-transform: none;
+  color: var(--ink);
+}
+
+.subheading {
+  margin-bottom: 0.25rem !important;
+  font-family: inherit;
+  font-size: 1rem;
+  font-weight: 400;
+  text-transform: none;
+  color: var(--muted);
+}
+
+/* Sections: one column, no full-height blocks */
+section.resume-section {
+  display: block !important;
+  min-height: 0 !important;
+  padding: 0 0 2.25rem !important;
+  margin: 0 0 2.25rem;
+  border: 0;
+  border-bottom: 0;
+}
+
+section.resume-section > .my-auto {
+  margin: 0 !important;
+}
+
+#about {
+  padding-bottom: 1.5rem !important;
+  border-bottom: 1px solid var(--rule);
+}
+
+#about .mb-5 {
+  margin-bottom: 1rem !important;
+}
+
+#about .subheading {
+  margin-bottom: 1rem !important;
+}
+
+/* Experience, education and projects */
+.resume-item {
+  margin-bottom: 1.5rem !important;
+  gap: 0.25rem 1rem;
+}
+
+.resume-item:last-child {
+  margin-bottom: 0 !important;
+}
+
+.resume-content p {
+  margin: 0.5rem 0 0;
+  color: var(--ink);
+}
+
+.resume-content ul {
+  margin: 0.5rem 0 0;
+  padding-left: 1.1rem;
+  color: var(--ink);
+}
+
+.resume-content li {
+  margin-bottom: 0.25rem;
+}
+
+.resume-item {
+  flex-direction: row !important;
+  justify-content: space-between;
+}
+
+/* The content fills the row, so the date sits on the right edge */
+.resume-item .resume-content {
+  flex: 1 1 0;
+  min-width: 0;
+  margin-right: 0 !important;
+}
+
+.resume-date {
+  min-width: 0 !important;
+  font-size: 0.95rem;
+  white-space: nowrap;
+  text-align: right !important;
+  margin-left: auto;
+}
+
+.resume-date .text-primary {
+  color: var(--muted) !important;
+}
+
+.resume-content .text-primary {
+  color: var(--muted) !important;
+}
+
+/* Skills as plain text */
+.skill-list {
+  margin: 0 0 1rem;
+  color: var(--ink);
+}
+
+/* Projects */
+.fa-ul {
+  list-style: none;
+  margin-left: 0;
+  padding-left: 0;
+}
+
+.fa-ul .mb-3 {
+  margin-bottom: 1rem !important;
+}
+
+.fa-ul .mb-1 {
+  display: flex;
+  align-items: baseline;
+  gap: 0.4rem;
+}
+
+.fa-ul .mb-1 > a {
+  order: 2;
+}
+
+.fa-ul .mb-1 > div {
+  order: 1;
+  font-weight: 600;
+}
+
+.fa-ul small {
+  display: block;
+  color: var(--muted);
+  font-size: 0.95rem;
+}
+
+.fa-ul .fa-li {
+  position: static;
+  display: inline-block;
+  width: auto;
+  margin-left: 0.4rem;
+  color: var(--accent);
+}
+
+/* Contact */
+#contact .subheading {
+  margin-bottom: 0.1rem !important;
+}
+
+#contact .mb-3 {
+  margin-bottom: 0.75rem !important;
+}
+
+/* Print: a clean, one-page-friendly version */
+@media print {
+  .site-nav,
+  .fa-ul .fa-li {
+    display: none;
+  }
+
+  .page {
+    padding: 0;
+    max-width: none;
+  }
+
+  section.resume-section {
+    page-break-inside: avoid;
+  }
+
+  a {
+    color: var(--ink);
+    text-decoration: none;
+  }
+
+  @page {
+    margin: 1.5cm;
+  }
+}
