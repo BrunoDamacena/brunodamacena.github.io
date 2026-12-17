@@ -233,6 +233,44 @@ section.resume-section > .my-auto {
   margin-bottom: 0.75rem !important;
 }
 
+/* Phones: stack each entry so the text gets the full width.
+   "screen" keeps the printed version in two columns. */
+@media screen and (max-width: 767.98px) {
+  .resume-item {
+    flex-direction: column !important;
+    margin-bottom: 2.25rem !important;
+  }
+
+  .resume-item .resume-content {
+    flex: none;
+  }
+
+  /* Date goes above the job title instead of beside it */
+  .resume-date {
+    order: -1;
+    margin-left: 0;
+    white-space: normal;
+    text-align: left !important;
+    font-size: 0.875rem;
+  }
+
+  .resume-content li {
+    margin-bottom: 0.6rem;
+  }
+
+  .skill-list {
+    margin-bottom: 1.25rem;
+  }
+
+  .site-nav {
+    padding-top: 1.25rem;
+  }
+
+  .page {
+    padding-top: 2rem;
+  }
+}
+
 /* Print: a clean, one-page-friendly version */
 @media print {
   .site-nav,
