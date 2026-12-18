@@ -13,6 +13,19 @@ html {
   font-size: 16px;
 }
 
+/* Large monitors: everything is in rem, so raising the root size scales the whole page */
+@media screen and (min-width: 1600px) {
+  html {
+    font-size: 18px;
+  }
+}
+
+@media screen and (min-width: 2200px) {
+  html {
+    font-size: 21px;
+  }
+}
+
 body {
   margin: 0;
   padding: 0;
@@ -321,4 +334,253 @@ html[data-lang="pt"] [lang="en"] {
 #lang-toggle:hover {
   background: var(--accent);
   color: #fff;
+}
+
+/* Project carousel */
+.project-track {
+  list-style: none;
+  margin: 0;
+  padding: 0 0 0.25rem;
+  display: flex;
+  gap: 1rem;
+  overflow-x: auto;
+  scroll-snap-type: x mandatory;
+  scrollbar-width: none;
+}
+
+.project-track::-webkit-scrollbar {
+  display: none;
+}
+
+.project-card {
+  flex: 0 0 15rem;
+  scroll-snap-align: start;
+}
+
+.project-open {
+  display: block;
+  width: 100%;
+  height: 100%;
+  padding: 0;
+  border: 1px solid var(--rule);
+  background: #fff;
+  color: inherit;
+  font: inherit;
+  text-align: left;
+  cursor: pointer;
+}
+
+.project-open:hover,
+.project-open:focus-visible {
+  border-color: var(--accent);
+}
+
+.project-open img {
+  display: block;
+  width: 100%;
+  aspect-ratio: 16 / 10;
+  object-fit: cover;
+  object-position: top;
+  border-bottom: 1px solid var(--rule);
+  background: #f4f5f7;
+}
+
+.project-title {
+  display: block;
+  margin: 0.75rem 0.85rem 0.15rem;
+  font-weight: 600;
+  color: var(--ink);
+}
+
+.project-tag {
+  display: block;
+  margin: 0 0.85rem 0.85rem;
+  font-size: 0.9rem;
+  line-height: 1.4;
+  color: var(--muted);
+}
+
+.project-controls {
+  display: flex;
+  gap: 0.5rem;
+  margin-top: 0.75rem;
+}
+
+.square-btn {
+  width: 2rem;
+  height: 2rem;
+  padding: 0;
+  border: 1px solid var(--accent);
+  border-radius: 0;
+  background: #fff;
+  color: var(--accent);
+  font: inherit;
+  font-size: 1.25rem;
+  line-height: 1;
+  cursor: pointer;
+}
+
+.square-btn:hover:not(:disabled),
+.square-btn:focus-visible {
+  background: var(--accent);
+  color: #fff;
+}
+
+.square-btn:disabled {
+  border-color: var(--rule);
+  color: var(--rule);
+  cursor: default;
+}
+
+/* Project modal */
+html.modal-open {
+  overflow: hidden;
+}
+
+.project-modal {
+  width: min(52rem, calc(100vw - 2rem));
+  max-height: calc(100vh - 2rem);
+  margin: auto;
+  padding: 2.75rem 1.5rem 1.5rem;
+  border: 1px solid var(--rule);
+  border-radius: 0;
+  background: #fff;
+  color: var(--ink);
+  overflow-y: auto;
+}
+
+.project-modal:not([open]) {
+  display: none !important;
+}
+
+.project-modal::backdrop {
+  background: rgba(33, 37, 41, 0.55);
+}
+
+.pm-close {
+  position: absolute;
+  top: 0.75rem;
+  right: 0.75rem;
+  z-index: 2;
+  width: 1.75rem;
+  height: 1.75rem;
+  padding: 0;
+  border: 1px solid var(--rule);
+  border-radius: 0;
+  background: #fff;
+  color: var(--ink);
+  font-size: 1.25rem;
+  line-height: 1;
+  cursor: pointer;
+}
+
+.pm-close:hover,
+.pm-close:focus-visible {
+  border-color: var(--accent);
+  color: var(--accent);
+}
+
+.pm-viewer {
+  position: relative;
+  background: #f4f5f7;
+  border: 1px solid var(--rule);
+}
+
+.pm-track {
+  list-style: none;
+  margin: 0;
+  padding: 0;
+  display: flex;
+  overflow-x: auto;
+  scroll-snap-type: x mandatory;
+  scrollbar-width: none;
+}
+
+.pm-track::-webkit-scrollbar {
+  display: none;
+}
+
+.pm-slide {
+  flex: 0 0 100%;
+  height: min(28rem, 55vh);
+  scroll-snap-align: center;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.pm-slide img {
+  max-width: 100%;
+  max-height: 100%;
+  object-fit: contain;
+}
+
+.pm-nav {
+  position: absolute;
+  top: 50%;
+  transform: translateY(-50%);
+  width: 2rem;
+  height: 2.5rem;
+  padding: 0;
+  border: 1px solid var(--rule);
+  border-radius: 0;
+  background: rgba(255, 255, 255, 0.92);
+  color: var(--accent);
+  font-size: 1.5rem;
+  line-height: 1;
+  cursor: pointer;
+}
+
+.pm-nav:disabled {
+  display: none;
+}
+
+.pm-prev { left: 0.5rem; }
+.pm-next { right: 0.5rem; }
+
+.pm-bar {
+  display: flex;
+  justify-content: space-between;
+  gap: 1rem;
+  padding: 0.6rem 0;
+  font-size: 0.85rem;
+  color: var(--muted);
+}
+
+.pm-count {
+  white-space: nowrap;
+}
+
+.pm-text {
+  padding: 0.25rem 0 0;
+}
+
+.pm-text h3 {
+  margin-bottom: 0.5rem;
+}
+
+.pm-text p {
+  margin: 0 0 0.6rem;
+}
+
+.pm-stack {
+  font-size: 0.9rem;
+  color: var(--muted);
+}
+
+.pm-links {
+  margin-bottom: 0;
+}
+
+@media screen and (max-width: 767.98px) {
+  .project-card {
+    flex-basis: 78%;
+  }
+}
+
+@media print {
+  .project-controls,
+  .project-modal {
+    display: none;
+  }
 }

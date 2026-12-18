@@ -270,40 +270,13 @@
             <div class="my-auto">
                 <h2 class="mb-5" lang="en">Projects</h2>
                 <h2 class="mb-5" lang="pt">Projetos</h2>
-                <ul class="fa-ul mb-0">
-                    <li class="mb-3" lang="en">
-                        <div class="mb-1">
-                            <a href="https://github.com/BrunoDamacena/lp/tree/master/TP1" target="_blank"><i
-                                    class="fa-li fa fa-github" title="Go to Project"></i></a>
-                            <div>SmallOO</div>
-                        </div>
-                        <small class="mb-1">Final Project of the subject Programming Languages. The project consists of the development of an interpreter for an Object-Oriented programming language made by the professor, called SmallOO.</small>
-                    </li>
-                    <li class="mb-3" lang="pt">
-                        <div class="mb-1">
-                            <a href="https://github.com/BrunoDamacena/lp/tree/master/TP1" target="_blank"><i
-                                    class="fa-li fa fa-github" title="Ver projeto"></i></a>
-                            <div>SmallOO</div>
-                        </div>
-                        <small class="mb-1">Projeto final da disciplina Linguagens de Programação: desenvolvimento de um interpretador para a linguagem orientada a objetos SmallOO, criada pelo professor.</small>
-                    </li>
-                    <li class="mb-3" lang="en">
-                        <div class="mb-1">
-                            <a href="https://github.com/BrunoDamacena/aeds1/tree/master/TP1" target="_blank"><i
-                                    class="fa-li fa fa-github" title="Go to Project"></i></a>
-                            <div>The Knapsack Problem</div>
-                        </div>
-                        <small class="mb-1">Algorithm and Data Structures Practical Work to study and understand Programming Paradigms and NP-Complete problems by implementing heuristic and brute-force algorithms to solve The Knapsack Problem.</small>
-                    </li>
-                    <li class="mb-3" lang="pt">
-                        <div class="mb-1">
-                            <a href="https://github.com/BrunoDamacena/aeds1/tree/master/TP1" target="_blank"><i
-                                    class="fa-li fa fa-github" title="Ver projeto"></i></a>
-                            <div>O Problema da Mochila</div>
-                        </div>
-                        <small class="mb-1">Trabalho prático de Algoritmos e Estruturas de Dados para estudar paradigmas de programação e problemas NP-completos, implementando algoritmos heurísticos e de força bruta para o Problema da Mochila.</small>
-                    </li>
-                </ul>
+                <div class="project-carousel">
+                    <ul class="project-track" id="project-track" aria-label="Projects"></ul>
+                    <div class="project-controls">
+                        <button type="button" id="project-prev" class="square-btn" aria-label="Previous projects">&#8249;</button>
+                        <button type="button" id="project-next" class="square-btn" aria-label="Next projects">&#8250;</button>
+                    </div>
+                </div>
             </div>
         </section>
 
@@ -329,6 +302,11 @@
 
     </div>
 
+    <dialog id="project-modal" class="project-modal" aria-labelledby="project-modal-title">
+        <button type="button" class="pm-close" aria-label="Close">&times;</button>
+        <div id="project-modal-body"></div>
+    </dialog>
+
     <!-- Bootstrap core JavaScript -->
     <script src="vendor/jquery/jquery.min.js"></script>
     <script src="vendor/bootstrap/js/bootstrap.bundle.min.js"></script>
@@ -338,6 +316,8 @@
 
     <!-- Custom scripts for this template -->
     <script src="js/resume.min.js"></script>
+
+    <script src="js/projects.js"></script>
 
     <!-- Language switch: English by default, remembers the last choice -->
     <script>
