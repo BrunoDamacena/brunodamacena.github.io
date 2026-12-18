@@ -584,3 +584,19 @@ html.modal-open {
     display: none;
   }
 }
+
+/* Hero */
+.hero-role {
+  margin: 0 0 0.25rem;
+  font-size: 1.25rem;
+  font-weight: 600;
+  color: var(--accent);
+}
+
+.hero-links {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.5rem 1.25rem;
+  margin: 0;
+  font-weight: 600;
+}
