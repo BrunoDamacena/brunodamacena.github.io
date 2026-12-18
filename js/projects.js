@@ -60,8 +60,8 @@
         pt: 'Orçamento por envelopes, com várias moedas, para uma família.'
       },
       text: {
-        en: 'A private budgeting web app for my household, inspired by YNAB. Every unit of money gets a job before it is spent, and BRL, USD and EUR are budgeted separately. Money is stored as integer minor units, the budget math is a pure, heavily tested function, and the API client is generated from OpenAPI. Self-hosted with encrypted backups. Screenshots use demo data.',
-        pt: 'Aplicativo web privado de orçamento para a minha casa, inspirado no YNAB. Cada centavo recebe uma função antes de ser gasto, e BRL, USD e EUR são orçados separadamente. Valores são inteiros em unidades mínimas, o cálculo do orçamento é uma função pura e muito testada, e o cliente da API é gerado a partir do OpenAPI. Hospedado em casa, com backups criptografados. As capturas usam dados fictícios.'
+        en: 'A private budgeting web app for my household, inspired by YNAB. Every unit of money gets a job before it is spent, and BRL, USD and EUR are budgeted separately. Money is stored as integer cents units, the budget math is a pure, heavily tested function, and the API client is generated from OpenAPI. Self-hosted with encrypted backups. Screenshots use demo data.',
+        pt: 'Aplicativo web privado de orçamento para a minha casa, inspirado no YNAB. Cada centavo recebe uma função antes de ser gasto, e BRL, USD e EUR são orçados separadamente. Valores são inteiros em centavos, o cálculo do orçamento é uma função pura e exaustivamente testada, e o cliente da API é gerado a partir do OpenAPI. Self-hosted, com backups criptografados. As capturas de tela usam dados fictícios.'
       },
       stack: 'NestJS · PostgreSQL · Prisma · React · TypeScript · Docker',
       links: [],
@@ -133,7 +133,7 @@
       },
       stack: 'NestJS · Prisma · PostgreSQL · React · SSE · Docker',
       links: [],
-      note: { en: 'Self-hosted for my household; the source code is not public.', pt: 'Hospedado em casa para a minha família; o código-fonte não é público.' },
+      note: { en: 'Self-hosted for my household; the source code is not public.', pt: 'Self-hosted para a minha casa; o código-fonte não é público.' },
       images: [
         ['01-shopping-list.webp', 'The shopping list, grouped by store section', 'A lista de compras, agrupada por seção do mercado'],
         ['02-tick-off-undo.webp', 'Tick off an item, with one tap to undo', 'Marque um item, com um toque para desfazer'],
