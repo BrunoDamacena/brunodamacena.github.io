@@ -39,7 +39,7 @@
             <li lang="pt"><a href="#skills">Competências</a></li>
             <li lang="pt"><a href="#projects">Projetos</a></li>
             <li lang="pt"><a href="#contact">Contato</a></li>
-            <li class="lang-switch"><button type="button" id="lang-toggle">Português</button></li>
+            <li class="lang-switch" role="group" aria-label="Language"><button type="button" data-lang="en" aria-label="English">EN</button><span aria-hidden="true">|</span><button type="button" data-lang="pt" aria-label="Português">PT</button></li>
         </ul>
     </nav>
 
@@ -322,13 +322,15 @@
     <script>
         (function () {
             var root = document.documentElement;
-            var button = document.getElementById('lang-toggle');
+            var buttons = document.querySelectorAll('.lang-switch button');
             var key = 'site-lang';
 
             function setLanguage(lang) {
                 root.setAttribute('data-lang', lang);
                 root.setAttribute('lang', lang === 'pt' ? 'pt-BR' : 'en');
-                button.textContent = lang === 'pt' ? 'English' : 'Português';
+                buttons.forEach(function (b) {
+                    b.setAttribute('aria-pressed', b.getAttribute('data-lang') === lang ? 'true' : 'false');
+                });
                 try { localStorage.setItem(key, lang); } catch (e) { }
             }
 
@@ -336,8 +338,8 @@
             try { saved = localStorage.getItem(key); } catch (e) { }
             setLanguage(saved === 'pt' ? 'pt' : 'en');
 
-            button.addEventListener('click', function () {
-                setLanguage(root.getAttribute('data-lang') === 'pt' ? 'en' : 'pt');
+            buttons.forEach(function (b) {
+                b.addEventListener('click', function () { setLanguage(b.getAttribute('data-lang')); });
             });
         })();
     </script>

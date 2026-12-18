@@ -290,20 +290,34 @@ html[data-lang="pt"] [lang="en"] {
   margin-left: auto;
 }
 
-#lang-toggle {
-  padding: 0.15rem 0.6rem;
-  border: 1px solid var(--accent);
-  border-radius: 0;
-  background: #fff;
+.lang-switch {
+  display: flex;
+  align-items: baseline;
+  gap: 0.4rem;
+}
+
+.lang-switch button {
+  padding: 0;
+  border: 0;
+  background: none;
   color: var(--accent);
   font: inherit;
-  font-size: 0.9rem;
   cursor: pointer;
 }
 
-#lang-toggle:hover {
-  background: var(--accent);
-  color: #fff;
+.lang-switch button:hover {
+  text-decoration: underline;
+}
+
+.lang-switch button[aria-pressed="true"] {
+  color: var(--ink);
+  font-weight: 700;
+  cursor: default;
+  text-decoration: none;
+}
+
+.lang-switch span {
+  color: var(--muted);
 }
 
 /* Project grid */
