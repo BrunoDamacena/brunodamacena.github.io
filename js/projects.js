@@ -1,11 +1,11 @@
-/* Projects: a card carousel and a modal with a screenshot carousel.
+/* Projects: a card grid and a modal with a screenshot carousel.
    Text is bilingual; the page's [lang] rules show the active language. */
 (function () {
   var base = 'img/projects/';
 
   var projects = [
     {
-      id: 'wagering', cover: '01-architecture.png', coverPt: '01-architecture.pt.png',
+      id: 'wagering', cover: '01-architecture.webp', coverPt: '01-architecture.pt.webp',
       title: 'Distributed Wagering Processor',
       tag: {
         en: 'Moves money for game bets exactly once, even through duplicates, races and crashes.',
@@ -18,16 +18,16 @@
       stack: 'TypeScript · NestJS · PostgreSQL · MikroORM · Amazon SQS · Docker',
       links: [{ href: 'https://github.com/BrunoDamacena/distributed-wagering-processor', en: 'Source code', pt: 'Código-fonte' }],
       images: [
-        ['01-architecture.png', 'One transaction per operation, SQS only as transport', 'Uma transação por operação, SQS apenas como transporte', '01-architecture.pt.png'],
-        ['02-idempotency.png', 'Idempotency: the same request twice debits once', 'Idempotência: a mesma requisição duas vezes debita uma só vez', '02-idempotency.pt.png'],
-        ['03-concurrency.png', 'Concurrency: 20 parallel bets, never overdrawn', 'Concorrência: 20 apostas paralelas, sem saldo negativo', '03-concurrency.pt.png'],
-        ['04-out-of-order.png', 'A refund that arrives before its bet resolves on its own', 'Um estorno que chega antes da aposta se resolve sozinho', '04-out-of-order.pt.png'],
-        ['05-ledger.png', 'Append-only ledger and reconciliation', 'Ledger imutável e reconciliação', '05-ledger.pt.png'],
-        ['06-tests.png', '188 tests against real PostgreSQL and SQS', '188 testes contra PostgreSQL e SQS reais', '06-tests.pt.png']
+        ['01-architecture.webp', 'One transaction per operation, SQS only as transport', 'Uma transação por operação, SQS apenas como transporte', '01-architecture.pt.webp'],
+        ['02-idempotency.webp', 'Idempotency: the same request twice debits once', 'Idempotência: a mesma requisição duas vezes debita uma só vez', '02-idempotency.pt.webp'],
+        ['03-concurrency.webp', 'Concurrency: 20 parallel bets, never overdrawn', 'Concorrência: 20 apostas paralelas, sem saldo negativo', '03-concurrency.pt.webp'],
+        ['04-out-of-order.webp', 'A refund that arrives before its bet resolves on its own', 'Um estorno que chega antes da aposta se resolve sozinho', '04-out-of-order.pt.webp'],
+        ['05-ledger.webp', 'Append-only ledger and reconciliation', 'Ledger imutável e reconciliação', '05-ledger.pt.webp'],
+        ['06-tests.webp', '188 tests against real PostgreSQL and SQS', '188 testes contra PostgreSQL e SQS reais', '06-tests.pt.webp']
       ]
     },
     {
-      id: 'bus-tracker', cover: '2-following-the-bus.png',
+      id: 'bus-tracker', cover: '2-following-the-bus.webp',
       title: 'School Bus Live Tracking',
       tag: {
         en: 'Parents follow their child\'s school bus live, backed by MQTT telemetry and geofencing.',
@@ -43,17 +43,17 @@
         { href: 'https://github.com/BrunoDamacena/bus-tracker', en: 'Source code', pt: 'Código-fonte' }
       ],
       images: [
-        ['1-sign-in.png', 'Guardians sign in with their own account', 'Responsáveis entram com a própria conta'],
-        ['2-following-the-bus.png', 'Following two siblings live in Belo Horizonte', 'Acompanhando dois irmãos ao vivo em Belo Horizonte'],
-        ['3-boarding-along-the-route.png', 'Three children boarding at different stops', 'Três crianças embarcando em paradas diferentes'],
-        ['4-sao-paulo.png', 'Another bus, running at the same time in São Paulo', 'Outro ônibus, ao mesmo tempo em São Paulo'],
-        ['5-rio-dropped-off.png', 'Trip complete in Rio de Janeiro: both children dropped off', 'Viagem concluída no Rio de Janeiro: as duas crianças deixadas na escola'],
-        ['6-rest-api.png', 'REST API documented with OpenAPI', 'API REST documentada com OpenAPI'],
-        ['7-architecture.png', 'How devices, broker, API, database and browser fit together', 'Como dispositivos, broker, API, banco e navegador se conectam']
+        ['1-sign-in.webp', 'Guardians sign in with their own account', 'Responsáveis entram com a própria conta'],
+        ['2-following-the-bus.webp', 'Following two siblings live in Belo Horizonte', 'Acompanhando dois irmãos ao vivo em Belo Horizonte'],
+        ['3-boarding-along-the-route.webp', 'Three children boarding at different stops', 'Três crianças embarcando em paradas diferentes'],
+        ['4-sao-paulo.webp', 'Another bus, running at the same time in São Paulo', 'Outro ônibus, ao mesmo tempo em São Paulo'],
+        ['5-rio-dropped-off.webp', 'Trip complete in Rio de Janeiro: both children dropped off', 'Viagem concluída no Rio de Janeiro: as duas crianças deixadas na escola'],
+        ['6-rest-api.webp', 'REST API documented with OpenAPI', 'API REST documentada com OpenAPI'],
+        ['7-architecture.webp', 'How devices, broker, API, database and browser fit together', 'Como dispositivos, broker, API, banco e navegador se conectam']
       ]
     },
     {
-      id: 'envo', cover: '01-plan.png',
+      id: 'envo', cover: '01-plan.webp',
       title: 'Envo',
       tag: {
         en: 'Multi-currency envelope budgeting for a household.',
@@ -65,18 +65,19 @@
       },
       stack: 'NestJS · PostgreSQL · Prisma · React · TypeScript · Docker',
       links: [],
+      note: { en: 'Self-hosted for my household; the source code is not public.', pt: 'Hospedado em casa para a minha família; o código-fonte não é público.' },
       images: [
-        ['01-plan.png', 'The monthly plan: every unit of money gets a job', 'O plano mensal: cada centavo recebe uma função'],
-        ['02-account-register.png', 'Account register with scheduled transactions', 'Extrato da conta com transações agendadas'],
-        ['03-spending-breakdown.png', 'Where the money went', 'Para onde o dinheiro foi'],
-        ['04-spending-trends.png', 'Spending over twelve months', 'Gastos ao longo de doze meses'],
-        ['05-net-worth.png', 'Net worth, assets against debts', 'Patrimônio líquido, ativos contra dívidas'],
-        ['06-income-vs-expense.png', 'Income versus expense', 'Receitas versus despesas'],
-        ['07-exchanges.png', 'Currency exchanges at the rate you really got', 'Câmbio pela taxa realmente obtida']
+        ['01-plan.webp', 'The monthly plan: every unit of money gets a job', 'O plano mensal: cada centavo recebe uma função'],
+        ['02-account-register.webp', 'Account register with scheduled transactions', 'Extrato da conta com transações agendadas'],
+        ['03-spending-breakdown.webp', 'Where the money went', 'Para onde o dinheiro foi'],
+        ['04-spending-trends.webp', 'Spending over twelve months', 'Gastos ao longo de doze meses'],
+        ['05-net-worth.webp', 'Net worth, assets against debts', 'Patrimônio líquido, ativos contra dívidas'],
+        ['06-income-vs-expense.webp', 'Income versus expense', 'Receitas versus despesas'],
+        ['07-exchanges.webp', 'Currency exchanges at the rate you really got', 'Câmbio pela taxa realmente obtida']
       ]
     },
     {
-      id: 'office', cover: '02-search.png',
+      id: 'office', cover: '02-search.webp',
       title: 'The Office Quotes',
       tag: {
         en: 'REST API and web app to search 60,000 lines from The Office.',
@@ -89,17 +90,17 @@
       stack: 'NestJS · TypeORM · MySQL · React · Docker',
       links: [{ href: 'https://theofficequotes.brunodamacena.dev', en: 'Live site', pt: 'Site' }],
       images: [
-        ['02-search.png', 'Search that groups repeated lines and counts them', 'Busca que agrupa falas repetidas e as conta'],
-        ['01-random.png', 'A random quote, one click at a time', 'Uma frase aleatória a cada clique'],
-        ['03-characters.png', 'Characters ranked by how much they say', 'Personagens ordenados pelo número de falas'],
-        ['04-character.png', 'Every line from a single character', 'Todas as falas de um personagem'],
-        ['05-episodes.png', 'Episodes filtered by season or title', 'Episódios filtrados por temporada ou título'],
-        ['06-transcript.png', 'Full transcripts, scene by scene', 'Roteiros completos, cena a cena'],
-        ['07-api-docs.png', 'Interactive API documentation', 'Documentação interativa da API']
+        ['02-search.webp', 'Search that groups repeated lines and counts them', 'Busca que agrupa falas repetidas e as conta'],
+        ['01-random.webp', 'A random quote, one click at a time', 'Uma frase aleatória a cada clique'],
+        ['03-characters.webp', 'Characters ranked by how much they say', 'Personagens ordenados pelo número de falas'],
+        ['04-character.webp', 'Every line from a single character', 'Todas as falas de um personagem'],
+        ['05-episodes.webp', 'Episodes filtered by season or title', 'Episódios filtrados por temporada ou título'],
+        ['06-transcript.webp', 'Full transcripts, scene by scene', 'Roteiros completos, cena a cena'],
+        ['07-api-docs.webp', 'Interactive API documentation', 'Documentação interativa da API']
       ]
     },
     {
-      id: 'poker', cover: '01-api-overview.png',
+      id: 'poker', cover: '01-api-overview.webp',
       title: 'Poker Hand Evaluation API',
       tag: {
         en: 'Deals five-card hands and decides the winner, safely under concurrency.',
@@ -112,15 +113,15 @@
       stack: 'TypeScript · NestJS · TypeORM · PostgreSQL · Testcontainers',
       links: [{ href: 'https://github.com/BrunoDamacena/poker-app', en: 'Source code', pt: 'Código-fonte' }],
       images: [
-        ['01-api-overview.png', 'The API at a glance', 'A API em resumo'],
-        ['02-deal-hand.png', 'Dealing a five-card hand', 'Distribuindo uma mão de cinco cartas'],
-        ['03-evaluation.png', 'Ranking the hands and naming the winner', 'Classificando as mãos e apontando o vencedor'],
-        ['04-deck-in-use.png', 'One deck, one game', 'Um baralho, um jogo'],
-        ['05-data-model.png', 'Data model', 'Modelo de dados']
+        ['01-api-overview.webp', 'The API at a glance', 'A API em resumo'],
+        ['02-deal-hand.webp', 'Dealing a five-card hand', 'Distribuindo uma mão de cinco cartas'],
+        ['03-evaluation.webp', 'Ranking the hands and naming the winner', 'Classificando as mãos e apontando o vencedor'],
+        ['04-deck-in-use.webp', 'One deck, one game', 'Um baralho, um jogo'],
+        ['05-data-model.webp', 'Data model', 'Modelo de dados']
       ]
     },
     {
-      id: 'groceries', cover: '04-stock-desktop.png',
+      id: 'groceries', cover: '04-stock-desktop.webp',
       title: 'Groceries List',
       tag: {
         en: 'Shared, real-time, offline-first shopping list and pantry.',
@@ -132,13 +133,14 @@
       },
       stack: 'NestJS · Prisma · PostgreSQL · React · SSE · Docker',
       links: [],
+      note: { en: 'Self-hosted for my household; the source code is not public.', pt: 'Hospedado em casa para a minha família; o código-fonte não é público.' },
       images: [
-        ['01-shopping-list.png', 'The shopping list, grouped by store section', 'A lista de compras, agrupada por seção do mercado'],
-        ['02-tick-off-undo.png', 'Tick off an item, with one tap to undo', 'Marque um item, com um toque para desfazer'],
-        ['03-quick-add.png', 'Quick add with suggestions and automatic categories', 'Adição rápida com sugestões e categorias automáticas'],
-        ['04-stock-desktop.png', 'The pantry on desktop', 'A despensa no computador'],
-        ['05-item-details.png', 'Item details: photo, category, stock and reminder frequency', 'Detalhes do item: foto, categoria, estoque e frequência do lembrete'],
-        ['06-reminders.png', 'Restock reminders', 'Lembretes de reposição']
+        ['01-shopping-list.webp', 'The shopping list, grouped by store section', 'A lista de compras, agrupada por seção do mercado'],
+        ['02-tick-off-undo.webp', 'Tick off an item, with one tap to undo', 'Marque um item, com um toque para desfazer'],
+        ['03-quick-add.webp', 'Quick add with suggestions and automatic categories', 'Adição rápida com sugestões e categorias automáticas'],
+        ['04-stock-desktop.webp', 'The pantry on desktop', 'A despensa no computador'],
+        ['05-item-details.webp', 'Item details: photo, category, stock and reminder frequency', 'Detalhes do item: foto, categoria, estoque e frequência do lembrete'],
+        ['06-reminders.webp', 'Restock reminders', 'Lembretes de reposição']
       ]
     }
   ];
@@ -151,86 +153,21 @@
     return '<' + tag + ' lang="en">' + esc(en) + '</' + tag + '><' + tag + ' lang="pt">' + esc(pt) + '</' + tag + '>';
   }
 
-  /* ---------- Card carousel ---------- */
+  /* ---------- Card grid ---------- */
   var track = document.getElementById('project-track');
-  var cardPrev = document.getElementById('project-prev');
-  var cardNext = document.getElementById('project-next');
   if (!track) return;
 
-  function cardsHtml(clone) {
-    return projects.map(function (p, i) {
-      return '<li class="project-card"' + (clone ? ' aria-hidden="true"' : '') + '>' +
-        '<button type="button" class="project-open" data-index="' + i + '"' + (clone ? ' tabindex="-1"' : '') + '>' +
-        (p.coverPt
-          ? '<img lang="en" src="' + base + p.id + '/' + p.cover + '" alt="" loading="lazy">' +
-            '<img lang="pt" src="' + base + p.id + '/' + p.coverPt + '" alt="" loading="lazy">'
-          : '<img src="' + base + p.id + '/' + p.cover + '" alt="" loading="lazy">') +
-        '<span class="project-title">' + esc(p.title) + '</span>' +
-        both(p.tag.en, p.tag.pt, 'span').replace(/<span lang/g, '<span class="project-tag" lang') +
-        '</button></li>';
-    }).join('');
-  }
-  /* Three identical sets: the visitor stays in the middle one, and when scrolling settles
-     in a clone set the track jumps by one set's width, which looks identical. */
-  track.innerHTML = cardsHtml(true) + cardsHtml(false) + cardsHtml(true);
-
-  /* Circular: previous and next always move by one card, in either direction, with no jump. */
-  var AUTO_MS = 6000;
-  var timer = null, hovering = false, touching = false;
-  var reduceMotion = window.matchMedia && window.matchMedia('(prefers-reduced-motion: reduce)').matches;
-
-  function cardStep() {
-    var c = track.querySelector('.project-card');
-    var gap = parseFloat(getComputedStyle(track).columnGap) || 16;
-    return c ? c.getBoundingClientRect().width + gap : 260;
-  }
-  function setWidth() { return cardStep() * projects.length; }
-  function jump(by) {
-    track.style.scrollSnapType = 'none';
-    track.scrollLeft += by;
-    track.style.scrollSnapType = '';
-  }
-  function normalize() {
-    var w = setWidth();
-    if (track.scrollLeft < w - 2) jump(w);
-    else if (track.scrollLeft >= 2 * w - 2) jump(-w);
-  }
-  function showNext() { track.scrollBy({ left: cardStep(), behavior: 'smooth' }); }
-  function showPrev() { track.scrollBy({ left: -cardStep(), behavior: 'smooth' }); }
-
-  var settle = null;
-  track.addEventListener('scroll', function () {
-    clearTimeout(settle);
-    settle = setTimeout(normalize, 120);
-  }, { passive: true });
-  function centre() { track.style.scrollSnapType = 'none'; track.scrollLeft = setWidth(); track.style.scrollSnapType = ''; }
-  var lastWidth = window.innerWidth;
-  window.addEventListener('resize', function () {
-    if (window.innerWidth !== lastWidth) { lastWidth = window.innerWidth; centre(); }
-  });
-  window.addEventListener('load', centre);
-  centre();
-
-  /* Auto-roll, paused while the visitor is interacting, the tab is hidden or a modal is open. */
-  function stopAuto() { clearInterval(timer); timer = null; }
-  function startAuto() {
-    stopAuto();
-    if (reduceMotion || hovering || touching || document.hidden) return;
-    timer = setInterval(function () {
-      var open = document.getElementById('project-modal');
-      if (!(open && open.open)) showNext();
-    }, AUTO_MS);
-  }
-
-  cardPrev.addEventListener('click', function () { showPrev(); startAuto(); });
-  cardNext.addEventListener('click', function () { showNext(); startAuto(); });
-  var box = track.parentNode;
-  box.addEventListener('mouseenter', function () { hovering = true; stopAuto(); });
-  box.addEventListener('mouseleave', function () { hovering = false; startAuto(); });
-  track.addEventListener('touchstart', function () { touching = true; stopAuto(); }, { passive: true });
-  track.addEventListener('touchend', function () { touching = false; startAuto(); }, { passive: true });
-  document.addEventListener('visibilitychange', startAuto);
-  startAuto();
+  track.innerHTML = projects.map(function (p, i) {
+    return '<li class="project-card">' +
+      '<button type="button" class="project-open" data-index="' + i + '">' +
+      (p.coverPt
+        ? '<img lang="en" src="' + base + p.id + '/' + p.cover + '" alt="" loading="lazy">' +
+          '<img lang="pt" src="' + base + p.id + '/' + p.coverPt + '" alt="" loading="lazy">'
+        : '<img src="' + base + p.id + '/' + p.cover + '" alt="" loading="lazy">') +
+      '<span class="project-title">' + esc(p.title) + '</span>' +
+      both(p.tag.en, p.tag.pt, 'span').replace(/<span lang/g, '<span class="project-tag" lang') +
+      '</button></li>';
+  }).join('');
 
   /* ---------- Modal ---------- */
   var dialog = document.getElementById('project-modal');
@@ -264,6 +201,7 @@
         (p.links.length ? '<p class="pm-links">' + p.links.map(function (l) {
           return '<a href="' + l.href + '" target="_blank" rel="noopener">' + both(l.en, l.pt) + '</a>';
         }).join(' · ') + '</p>' : '') +
+        (p.note ? '<p class="pm-note">' + both(p.note.en, p.note.pt) + '</p>' : '') +
       '</div>';
 
     var t = document.getElementById('pm-track');
